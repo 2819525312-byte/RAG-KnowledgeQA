@@ -84,7 +84,7 @@
 ### 1. 克隆仓库
 
 ```bash
-git clone https://github.com/your-username/RAG-KnowledgeQA.git
+git clone https://github.com/2819525312-byte/RAG-KnowledgeQA.git
 cd RAG-KnowledgeQA
 ```
 
