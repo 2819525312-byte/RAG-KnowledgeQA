@@ -1,0 +1,26 @@
+# RAG 核心依赖
+langchain>=0.1.0
+langchain-community>=0.1.0
+
+# 向量数据库
+chromadb>=0.4.22
+
+# Embedding 模型
+sentence-transformers>=2.2.0
+
+# 文档解析
+pypdf>=3.0.0
+python-docx>=1.1.0
+
+# Web 框架
+fastapi>=0.109.0
+uvicorn>=0.27.0
+gradio>=4.0.0
+
+# LLM 客户端 (ChatGLM3 兼容 OpenAI API)
+openai>=1.0.0
+
+# 工具
+python-multipart>=0.0.6
+tiktoken>=0.5.0
+numpy>=1.24.0
